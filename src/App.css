@@ -1,0 +1,47 @@
+.square {
+  background: #fff;
+  border: 2px solid #000;
+  float: left;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 80px;
+  height: 80px;
+  margin: 4px;
+  text-align: center;
+  width: 80px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.square:hover {
+  background: #f0f0f0;
+}
+
+.board-row:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.status {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.game-info {
+  margin-left: 30px;
+}
+
+button {
+  border-radius: 8px;
+}
